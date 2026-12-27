@@ -1,47 +1,68 @@
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Vinícius Kohl — Software Engineer. Full-stack development, systems architecture, automation and applied AI."></p>
+
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Vinícius Kohl — Software Engineering. Full-stack, Systems, AI &amp; Automation." width="100%">
+  <a href="#selected-work"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="#engineering"><strong>Engineering</strong></a> &nbsp;·&nbsp;
+  <a href="#toolkit"><strong>Toolkit</strong></a> &nbsp;·&nbsp;
+  <a href="#background"><strong>Background</strong></a> &nbsp;·&nbsp;
+  <a href="README.md"><strong>Português ↗</strong></a>
 </p>
 
-<p align="right"><a href="README.md">Português</a> · <strong>English</strong></p>
+### Software engineering with a product mindset.
 
-## About me
+I build web applications, integrations and automation solutions that connect technology to real business operations. My background combines full-stack development, technical leadership, systems architecture and infrastructure, with a focus on turning complex requirements into maintainable software.
 
-I'm a software engineer with experience in technical leadership, full-stack development and process automation. I focus on turning real-world business problems into reliable, maintainable and well-integrated software.
+I work from problem discovery to delivery: interfaces, APIs, data modeling, service integrations, business rules, testing and operations.
 
-My work brings together software development, systems architecture, infrastructure and applied artificial intelligence — from understanding business processes to implementing and operating solutions.
+## Selected work
 
-## Engineering focus
+A selection of my public work and experience building business software.
 
-| Software engineering | Integrations & automation | Platform & AI |
-| :--- | :--- | :--- |
-| Web applications, REST APIs, data modeling and code quality. | System integrations, workflows, document processing and operational efficiency. | Containerized services, Linux infrastructure and AI-powered applications. |
+<p align="center"><a href="https://reparadoracezar.com.br"><img src="assets/project-web.svg" width="100%" alt="Reparadora Cezar — public institutional website"></a></p>
 
-## Applied experience
+**[Visit the website ↗](https://reparadoracezar.com.br)**
 
-My work includes projects at the intersection of engineering and business operations:
+<sub>Conceptual illustration. Private source code and project information remain protected.</sub>
 
-- **Management and operational intelligence systems** — web applications integrated with CRMs, business metrics, rules and workflows.
-- **Process and document automation** — pipelines featuring validation, exception handling and service integrations.
-- **Communication platforms** — web-based support experiences, messaging integrations and service-oriented architecture.
+## Engineering
 
-> Corporate and in-development product source code remains private. My public portfolio showcases technical knowledge and engineering practices without exposing intellectual property.
+<table>
+<tr><td width="50%" valign="top"><h3>Architecture & product</h3>
+Modular systems, clear API contracts, separation of concerns and documented technical decisions.</td>
+<td width="50%" valign="top"><h3>Data & reliability</h3>
+Relational modeling, data integrity, idempotent processing, traceability and failure handling.</td></tr>
+<tr><td valign="top"><h3>Integrations & automation</h3>
+Connecting CRMs, messaging, services and documents with validation and exception handling.</td>
+<td valign="top"><h3>DevOps & quality</h3>
+Containers, development environments, automated testing, validation and secure operations.</td></tr>
+</table>
 
-## Technology stack
+**[Engineering notes and decision principles (Portuguese) ↗](portfolio/engineering-notes.md)**
 
-| Domain | Technologies |
-| :--- | :--- |
-| Front-end | TypeScript · React · JavaScript |
-| Back-end | Node.js · Express · Java · REST APIs |
-| Data | PostgreSQL · Redis · pgvector |
-| Infrastructure | Docker · Linux · Traefik |
-| Automation & AI | n8n · Make · LLM APIs · Playwright |
+## Toolkit
 
-## Education
+<p align="center"><img src="assets/engineering-stack.svg" width="100%" alt="Tools: React, TypeScript, Vite, Tailwind, Node.js, Java, Express, PostgreSQL, Redis, pgvector, Docker, Linux, Traefik, Git, n8n, Make, Playwright, LLM APIs and document intelligence."></p>
 
-- Postgraduate studies in Java
-- Systems Analysis and Development
-- Technical education in Electrical Systems and Automation
+<details>
+<summary><strong>Explore tools by context</strong></summary>
+
+- **Interfaces:** React, TypeScript, JavaScript, Vite, Tailwind CSS.
+- **Services:** Node.js, Express, Java, REST APIs, WebSockets.
+- **Data:** PostgreSQL, Redis, pgvector.
+- **Delivery:** Docker, Docker Swarm, Linux, Git, Traefik, Vercel.
+- **Automation:** n8n, Make, Playwright, API integrations.
+- **Applied AI:** LLM APIs, document processing and validation workflows.
+
+</details>
+
+## Background
+
+**Technology & innovation** — business software, systems integration and process transformation.
+
+**Technical leadership** — previous experience leading technical activities and supporting organized delivery.
+
+**Education** — postgraduate studies in Java · Systems Analysis and Development · technical education in Electrical Systems and Automation.
 
 ---
 
-<sub>Brazil · Software engineering · Continuous learning and building purposeful solutions.</sub>
+<p align="center"><strong>Build. Simplify. Evolve.</strong><br><sub>Vinícius Renosto Kohl · Brazil · <a href="README.md">Versão em português</a></sub></p>

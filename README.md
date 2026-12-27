@@ -1,47 +1,68 @@
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Vinícius Kohl — Software Engineer. Full-stack, arquitetura de sistemas, automação e inteligência artificial."></p>
+
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Vinícius Kohl — Software Engineering. Full-stack, Systems, AI &amp; Automation." width="100%">
+  <a href="#projetos-selecionados"><strong>Portfólio</strong></a> &nbsp;·&nbsp;
+  <a href="#engenharia"><strong>Engenharia</strong></a> &nbsp;·&nbsp;
+  <a href="#stack"><strong>Stack</strong></a> &nbsp;·&nbsp;
+  <a href="#trajetoria"><strong>Trajetória</strong></a> &nbsp;·&nbsp;
+  <a href="README.en.md"><strong>English ↗</strong></a>
 </p>
 
-<p align="right"><strong>Português</strong> · <a href="README.en.md">English</a></p>
+### Engenharia de software com visão de produto.
 
-## Sobre mim
+Desenvolvo aplicações web, integrações e soluções de automação que conectam tecnologia a operações reais. Minha trajetória combina desenvolvimento full-stack, liderança técnica, arquitetura de sistemas e infraestrutura, com foco em transformar requisitos complexos em software que possa ser mantido e evoluído.
 
-Sou engenheiro de software com experiência em liderança técnica, desenvolvimento full-stack e automação de processos. Meu foco é traduzir problemas reais de negócio em sistemas confiáveis, integráveis e fáceis de evoluir.
+Atuo do entendimento do problema à entrega: desenho de interfaces e APIs, modelagem de dados, integração de serviços, validação de regras de negócio, testes e operação.
 
-Atuo na interseção entre desenvolvimento de software, arquitetura de sistemas, infraestrutura e inteligência artificial aplicada — do entendimento do processo à implementação e operação da solução.
+## Projetos selecionados
 
-## Áreas de atuação
+Uma seleção do meu trabalho público e da experiência em desenvolvimento de soluções de negócio.
 
-| Engenharia de software | Integrações e automação | Plataforma e IA |
-| :--- | :--- | :--- |
-| Aplicações web, APIs REST, modelagem de dados e qualidade de código. | Integração de sistemas, workflows, processamento de documentos e redução de retrabalho. | Serviços containerizados, infraestrutura Linux e aplicações com modelos de IA. |
+<p align="center"><a href="https://reparadoracezar.com.br"><img src="assets/project-web.svg" width="100%" alt="Reparadora Cezar — site institucional publicado"></a></p>
 
-## Experiência aplicada
+**[Visitar o site ↗](https://reparadoracezar.com.br)**
 
-Minha atuação inclui projetos que conectam engenharia e operações de negócio:
+<sub>Ilustração conceitual. Código-fonte e informações de projetos privados permanecem protegidos.</sub>
 
-- **Sistemas de gestão e inteligência operacional** — aplicações web integradas a CRMs, indicadores, regras de negócio e fluxos de trabalho.
-- **Automação de processos e documentos** — pipelines com validação, tratamento de exceções e integração entre serviços.
-- **Plataformas de comunicação** — experiências web de atendimento, integrações de mensageria e arquitetura orientada a serviços.
+## Engenharia
 
-> O código de projetos corporativos e produtos em desenvolvimento permanece privado. O portfólio público é voltado a demonstrar conhecimentos e boas práticas sem expor propriedade intelectual.
+<table>
+<tr><td width="50%" valign="top"><h3>Arquitetura & produtos</h3>
+Sistemas modulares, APIs com contratos claros, separação de responsabilidades e decisões técnicas documentadas.</td>
+<td width="50%" valign="top"><h3>Dados & confiabilidade</h3>
+Modelagem relacional, integridade, processamento idempotente, rastreabilidade e tratamento de falhas.</td></tr>
+<tr><td valign="top"><h3>Integrações & automação</h3>
+Conexão entre CRMs, mensageria, serviços e documentos, com validação e controle de exceções.</td>
+<td valign="top"><h3>DevOps & qualidade</h3>
+Containerização, ambientes de desenvolvimento, testes automatizados, homologação e operação segura.</td></tr>
+</table>
 
-## Stack tecnológica
+**[Notas de engenharia e critérios de decisão ↗](portfolio/engineering-notes.md)**
 
-| Domínio | Tecnologias |
-| :--- | :--- |
-| Front-end | TypeScript · React · JavaScript |
-| Back-end | Node.js · Express · Java · REST APIs |
-| Dados | PostgreSQL · Redis · pgvector |
-| Infraestrutura | Docker · Linux · Traefik |
-| Automação e IA | n8n · Make · APIs de LLMs · Playwright |
+## Stack
 
-## Formação
+<p align="center"><img src="assets/engineering-stack.svg" width="100%" alt="Stack: React, TypeScript, Vite, Tailwind, Node.js, Java, Express, PostgreSQL, Redis, pgvector, Docker, Linux, Traefik, Git, n8n, Make, Playwright, APIs de LLM e inteligência documental."></p>
 
-- Pós-graduação em Java
-- Análise e Desenvolvimento de Sistemas
-- Formação técnica em Elétrica e Automação
+<details>
+<summary><strong>Ver tecnologias por contexto</strong></summary>
+
+- **Interfaces:** React, TypeScript, JavaScript, Vite, Tailwind CSS.
+- **Serviços:** Node.js, Express, Java, APIs REST, WebSockets.
+- **Dados:** PostgreSQL, Redis, pgvector.
+- **Entrega:** Docker, Docker Swarm, Linux, Git, Traefik, Vercel.
+- **Automação:** n8n, Make, Playwright, integrações com APIs.
+- **IA aplicada:** APIs de LLMs, processamento documental e fluxos com validação.
+
+</details>
+
+## Trajetória
+
+**Tecnologia & Inovação** — desenvolvimento de soluções corporativas, integração de sistemas e transformação de processos.
+
+**Liderança técnica** — experiência anterior conduzindo atividades técnicas e contribuindo para organização de entregas.
+
+**Formação** — Pós-graduação em Java · Tecnólogo em Análise e Desenvolvimento de Sistemas · Técnico em Elétrica e Automação.
 
 ---
 
-<sub>Brasil · Engenharia de software · Aprendizado contínuo e construção de soluções com propósito.</sub>
+<p align="center"><strong>Construir, simplificar, evoluir.</strong><br><sub>Vinícius Renosto Kohl · Brasil · <a href="README.en.md">English version</a></sub></p>

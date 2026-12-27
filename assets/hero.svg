@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="490" viewBox="0 0 1280 490" role="img" aria-labelledby="title desc">
+<title id="title">Vinícius Renosto Kohl — software engineer</title><desc id="desc">Personal portfolio identity with a sculptural geometric VK monogram, editorial typography and warm yellow accent.</desc>
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1C1C22"/><stop offset="1" stop-color="#101014"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5F1E5"/><stop offset=".52" stop-color="#C8C5BB"/><stop offset="1" stop-color="#71717A"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FCDB78"/><stop offset="1" stop-color="#FC8E44"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#A96546" stop-opacity=".40"/><stop offset="1" stop-color="#17171C" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" stroke="#E3DED4" stroke-opacity=".07" fill="none"/></pattern>
+ <clipPath id="clip"><rect width="1280" height="490" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1280" height="490" fill="url(#panel)"/>
+ <rect x="680" width="600" height="490" fill="url(#grid)"/><ellipse cx="1025" cy="240" rx="362" ry="306" fill="url(#glow)"/>
+ <path d="M720 0V490M700 425H1280" stroke="#E6E0D3" stroke-opacity=".12"/>
+ <path d="M715 320 1030 20M760 465 1265 165M892 490 1280 300" stroke="#E6E0D3" stroke-opacity=".11" fill="none"/>
+ <path d="M799 94H1240V399H799Z" stroke="#B5AFA2" stroke-opacity=".25" stroke-dasharray="3 9" fill="none"/>
+ <circle cx="800" cy="94" r="4" fill="#F4C65D"/><circle cx="1240" cy="399" r="4" fill="#F4C65D"/>
+ <!-- Designed monogram, a folded ribbon with clean bevels -->
+ <path d="M813 142h73l107 185-35 60-30-51z" fill="#4C4A4D"/>
+ <path d="M813 142h73l124 215h-74z" fill="url(#metal)"/>
+ <path d="M1011 357 1154 111h72l-177 305h-72z" fill="#A76539"/>
+ <path d="M936 357 1078 111h76l-144 246z" fill="url(#gold)"/>
+ <path d="M1074 254 1174 397h-79l-61-86z" fill="#77747A"/>
+ <path d="M1097 220 1225 397h-79l-84-117z" fill="url(#metal)"/>
+ <path d="M813 142H886L1010 357M1078 111H1154L1010 357" fill="none" stroke="#FFF8E6" stroke-opacity=".58" stroke-width="1.8"/>
+ <circle cx="56" cy="63" r="8" fill="#FED370"/><text x="78" y="70" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#E5C889">SOFTWARE ENGINEER</text>
+ <text x="51" y="183" font-family="Arial,Helvetica,sans-serif" font-size="94" font-weight="700" letter-spacing="-5" fill="#F5F1E9">Vinícius</text>
+ <text x="51" y="283" font-family="Arial,Helvetica,sans-serif" font-size="94" font-weight="700" letter-spacing="-5" fill="#F5F1E9">Kohl</text>
+ <rect x="57" y="317" width="604" height="1.5" fill="#4F4E53"/>
+ <text x="56" y="359" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" fill="#F4D481">Engineering digital products</text>
+ <text x="56" y="399" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#B9B6B2">Full-stack · Architecture · Automation · AI</text>
+ <text x="56" y="455" font-family="Arial,Helvetica,sans-serif" font-size="15.5" letter-spacing="1.7" fill="#A4A2A4">@VINICIUS-KOHL</text>
+ <text x="1234" y="455" font-family="Arial,Helvetica,sans-serif" font-size="15.5" text-anchor="end" letter-spacing="1.7" fill="#A4A2A4">BRAZIL</text>
+</g></svg>
