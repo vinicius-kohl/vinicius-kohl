@@ -4,7 +4,7 @@
   <a href="#projetos-selecionados"><strong>Portfólio</strong></a> &nbsp;·&nbsp;
   <a href="#engenharia"><strong>Engenharia</strong></a> &nbsp;·&nbsp;
   <a href="#stack"><strong>Stack</strong></a> &nbsp;·&nbsp;
-  <a href="#trajetoria"><strong>Trajetória</strong></a> &nbsp;·&nbsp;
+  <a href="#trajetória"><strong>Trajetória</strong></a> &nbsp;·&nbsp;
   <a href="README.en.md"><strong>English ↗</strong></a>
 </p>
 
