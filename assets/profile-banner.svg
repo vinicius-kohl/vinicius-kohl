@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">Vinícius Kohl — Software Engineer</title>
+  <desc id="desc">A dark navy typographic header with a teal systems architecture motif.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0B1424"/><stop offset="1" stop-color="#15263A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#53C7B3"/><stop offset="1" stop-color="#A7E6DA"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9DB8C7" stroke-opacity=".07"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="300" fill="url(#base)"/>
+    <rect x="790" width="490" height="300" fill="url(#grid)"/>
+    <path d="M800 0V300" stroke="#455A6C" stroke-opacity=".30"/>
+    <path d="M896 55H1044V109H1155V245H1044" fill="none" stroke="#3B6171" stroke-width="1.5"/>
+    <path d="M896 245H957V179H1044V55" fill="none" stroke="#3B6171" stroke-width="1.5"/>
+    <path d="M830 150H946M1044 150H1235M1044 192V264" fill="none" stroke="#3B6171" stroke-width="1.5"/>
+    <circle cx="896" cy="55" r="5" fill="#53C7B3"/><circle cx="896" cy="245" r="5" fill="#738B9D"/>
+    <circle cx="1155" cy="109" r="4" fill="#738B9D"/><circle cx="1155" cy="245" r="5" fill="#53C7B3"/>
+    <circle cx="1044" cy="55" r="4" fill="#738B9D"/><circle cx="1044" cy="264" r="4" fill="#738B9D"/>
+    <path d="M1044 95 1092 122V178L1044 205 996 178V122Z" fill="#112E3A" stroke="#53C7B3" stroke-width="2"/>
+    <path d="M1017 136 1044 121 1071 136V164L1044 180 1017 164Z" fill="none" stroke="#A7E6DA" stroke-width="1.5"/>
+    <path d="M1017 136 1044 151 1071 136M1044 151V180" fill="none" stroke="#A7E6DA" stroke-width="1.5"/>
+    <rect x="56" y="57" width="44" height="4" rx="2" fill="url(#accent)"/>
+    <text x="56" y="99" fill="#9BC6C5" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="600" letter-spacing="3.6">SOFTWARE ENGINEERING</text>
+    <text x="52" y="174" fill="#F6FAFC" font-family="Arial,Helvetica,sans-serif" font-size="69" font-weight="700" letter-spacing="-2.8">Vinícius Kohl</text>
+    <text x="57" y="222" fill="#BDC9D8" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400">Full-stack · Systems · AI &amp; Automation</text>
+    <path d="M56 263H718" stroke="#3A5368" stroke-width="1"/>
+  </g>
+</svg>
